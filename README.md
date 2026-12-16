@@ -68,6 +68,10 @@ The working input map and final note assignments will be documented alongside th
 
 Planned folders: firmware for Arduino code, host-bridge for Python MIDI translation, and docs for the matrix map and wiring notes.
 
+## Engineering notes
+
+- [Matrix and MIDI plan](docs/matrix-and-midi-plan.md): current switch evidence, matrix documentation template, host software path, and reliability requirements.
+
 ## About
 
 A hands-on music-technology project connecting reverse-engineered hardware, microcontroller firmware, MIDI, and a DAW workflow.
