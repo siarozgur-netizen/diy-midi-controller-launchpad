@@ -14,6 +14,10 @@
 
 ---
 
+![DIY MIDI controller signal path](docs/images/midi-signal-path.svg)
+
+> Eight switches were identified; complete MIDI behavior is still in progress.
+
 ## Overview
 
 This project turns a salvaged keyboard matrix into a custom MIDI controller, with a longer-term direction toward a compact launchpad with its own visual identity.
